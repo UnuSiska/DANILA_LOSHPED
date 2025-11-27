@@ -13,7 +13,7 @@ page = Blueprint('page', __name__)
 
 # Initialize the LLM model
 os.environ["GOOGLE_API_KEY"] = os.getenv("GOOGLE_API_KEY")
-llm = ChatGoogleGenerativeAI(model="gemini-pro")
+llm = ChatGoogleGenerativeAI(model="gemini-1.5-flash")
 
 # Define the report template
 report_template = """Generate a professional report on the following topic: Topic: {topic}
